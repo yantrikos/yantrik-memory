@@ -3,7 +3,7 @@ name: yantrik-memory
 version: 0.1.0
 type: plugin
 executesCode: true
-description: "Yantrik Memory — Persistent cognitive memory for AI agents. Powered by YantrikDB's 5-index architecture with personality traits, bond evolution, and context assembly."
+description: "Persistent cognitive memory for AI agents on the YantrikDB engine — hybrid recall, 9 evolving personality traits, bond progression, and a knowledge graph."
 metadata: {"openclaw":{"emoji":"\ud83e\udde0","category":"memory","provides":{"slot":"memory"},"events":["gateway:startup","command:new"]},"clawdbot":{"emoji":"\ud83e\udde0","category":"memory","provides":{"slot":"memory"},"events":["gateway:startup","command:new"]},"clawhub":{"emoji":"\ud83e\udde0","category":"memory","provides":{"slot":"memory"}}}
 ---
 
